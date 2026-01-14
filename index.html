@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message from General Secretary - PSAJK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #064e3b; /* Deep Emerald Green (Official/Islamic/Kashmir tone) */
+            --gold: #d4af37;    /* Metallic Gold */
+            --bg: #fdfbf7;      /* Cream Letterhead Paper */
+            --text: #2d3748;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Merriweather', serif;
+            background-color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            color: var(--text);
+        }
+
+        .letter-container {
+            background: var(--bg);
+            width: 100%;
+            max-width: 800px;
+            padding: 60px 50px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            position: relative;
+            border-top: 8px solid var(--primary);
+            border-bottom: 8px solid var(--primary);
+            opacity: 0; /* Hidden for animation */
+            transform: translateY(20px);
+            animation: riseUp 1s ease-out forwards;
+        }
+
+        /* Watermark Effect */
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 20rem;
+            color: rgba(6, 78, 59, 0.03); /* Very faint */
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .assoc-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 700;
+        }
+
+        .designation {
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        /* Content */
+        .content {
+            position: relative;
+            z-index: 1;
+            font-size: 1.05rem;
+            line-height: 1.9;
+            color: #333;
+        }
+
+        .salutation {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+
+        p { margin-bottom: 20px; }
+
+        .highlight {
+            color: var(--primary);
+            font-weight: 700;
+            background: rgba(212, 175, 55, 0.1);
+            padding: 0 5px;
+        }
+
+        /* Signature Section */
+        .signature-section {
+            margin-top: 60px;
+            display: flex;
+            justify-content: flex-end;
+            position: relative;
+            z-index: 1;
+        }
+
+        .sign-block {
+            text-align: center;
+            min-width: 250px;
+        }
+
+        .digital-sign {
+            font-family: 'Playfair Display', serif; /* Handwritten style fallback */
+            font-size: 1.8rem;
+            color: var(--primary);
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        .name-print {
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            border-top: 1px solid #ccc;
+            padding-top: 10px;
+        }
+
+        .role-print {
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .location-print {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 2px;
+        }
+
+        /* Button */
+        .share-btn-container {
+            text-align: center;
+            margin-top: 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .official-btn {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-family: 'Merriweather', serif;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        .official-btn:hover {
+            background: #043025;
+        }
+
+        /* Animations */
+        @keyframes riseUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+            .letter-container { padding: 40px 25px; }
+            .assoc-name { font-size: 1.4rem; }
+            .signature-section { justify-content: center; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="letter-container">
+        <i class="fas fa-university watermark"></i>
+
+        <div class="header">
+            <div class="assoc-name">Private Schools Association</div>
+            <div class="designation">Jammu & Kashmir (PSAJK)</div>
+        </div>
+
+        <div class="content">
+            <div class="salutation">Respected School Heads and Dear Students,</div>
+
+            <p>It gives me immense pride to address our vibrant educational fraternity today. The declaration of the <strong>Class 10th and 12th (Session 2025)</strong> results marks a momentous achievement for private education in the region.</p>
+
+            <p>To our <strong>Respected School Heads</strong>: This success is a reflection of your tireless stewardship. In challenging times, you have remained the pillars of resilience, ensuring that the flame of quality education continues to burn bright. Your leadership has not only produced grades but has shaped the character of our future generation.</p>
+
+            <p>To our <strong>Beloved Students</strong>: Congratulations! You have made your parents, your guardians, and your schools incredibly proud. Today’s result is the fruit of your hard work and discipline. Remember, this is just one stepping stone in a journey of lifelong excellence.</p>
+
+            <p>As we celebrate this collective victory, let us reaffirm our commitment to academic excellence and the holistic development of the youth of Jammu & Kashmir.</p>
+
+            <p>Warmest Congratulations.</p>
+        </div>
+
+        <div class="signature-section">
+            <div class="sign-block">
+                <div class="digital-sign">Faisal Islam Mir</div>
+                <div class="name-print">Faisal Islam Mir</div>
+                <div class="role-print">General Secretary</div>
+                <div class="location-print">Private Schools Association J&K</div>
+            </div>
+        </div>
+
+        <div class="share-btn-container">
+            <button class="official-btn" onclick="sharePage()">Share Message <i class="fas fa-share-alt"></i></button>
+        </div>
+    </div>
+
+    <script>
+        function sharePage() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Message from General Secretary PSAJK',
+                    text: 'Congratulations on Class 10th & 12th Results.',
+                    url: window.location.href,
+                });
+            } else {
+                alert("Link copied to clipboard!");
+                navigator.clipboard.writeText(window.location.href);
+            }
+        }
+    </script>
+</body>
+</html>
+
